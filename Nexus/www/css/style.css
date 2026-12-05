@@ -1,0 +1,307 @@
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* CORES DO NEXUS */
+:root {
+    --background: #0d0b14;
+    --sidebar: #12101b;
+    --card: #191625;
+    --purple: #9565f5;
+    --text: #f5f2ff;
+    --muted: #9690a5;
+    --border: #292438;
+}
+
+/* PÁGINA */
+body {
+    background: var(--background);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+}
+
+/* LAYOUT PRINCIPAL */
+.dashboard {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 240px;
+    background: var(--sidebar);
+    padding: 30px 22px;
+    border-right: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+}
+
+.logo {
+    font-size: 27px;
+    margin-bottom: 55px;
+}
+
+.logo span {
+    color: var(--purple);
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--muted);
+    padding: 13px;
+    border-radius: 9px;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    background: #292039;
+    color: var(--purple);
+}
+
+.sidebar-footer {
+    margin-top: auto;
+    font-size: 10px;
+    color: var(--muted);
+}
+
+/* CONTEÚDO */
+.main-content {
+    flex: 1;
+    padding: 40px;
+    min-width: 0;
+}
+
+/* CABEÇALHO */
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.eyebrow {
+    color: var(--purple);
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+h1 {
+    font-size: 32px;
+}
+
+.subtitle {
+    color: var(--muted);
+    margin-top: 9px;
+}
+
+.profile {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: var(--purple);
+    display: grid;
+    place-items: center;
+    font-weight: bold;
+}
+
+/* CARTÕES */
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    border-color: var(--purple);
+    transform: translateY(-3px);
+}
+
+.stats .card p {
+    color: var(--muted);
+}
+
+.stats .card h2 {
+    font-size: 30px;
+    margin: 18px 0 8px;
+}
+
+.stats .card span {
+    color: var(--purple);
+    font-size: 12px;
+}
+
+/* ÁREA INFERIOR */
+.content-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 20px;
+}
+
+.tasks h2,
+.focus h2 {
+    margin-bottom: 10px;
+}
+
+.task {
+    padding: 17px 0;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.task-dot {
+    width: 9px;
+    height: 9px;
+    background: var(--purple);
+    border-radius: 50%;
+}
+
+.timer {
+    font-size: 48px;
+    font-weight: bold;
+    color: var(--purple);
+    margin: 30px 0 15px;
+}
+
+/* BOTÃO */
+button {
+    background: var(--purple);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 9px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ad89ff;
+    transform: scale(1.03);
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 800px) {
+    .sidebar {
+        width: 180px;
+    }
+
+    .main-content {
+        padding: 20px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .content-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 550px) {
+    .sidebar {
+        width: 75px;
+        padding: 20px 8px;
+    }
+
+    .logo {
+        font-size: 18px;
+        margin-bottom: 30px;
+    }
+
+    nav a {
+        font-size: 11px;
+        padding: 10px 4px;
+        text-align: center;
+    }
+
+    .sidebar-footer {
+        display: none;
+    }
+
+    .main-content {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+}
+
+
+
+/* Campos de criação de tarefas */
+#newTaskInput,
+#taskDate {
+    width: 100%;
+    padding: 13px 15px;
+    background: #171522;
+    color: #ffffff;
+    border: 1px solid #302b42;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    box-sizing: border-box;
+}
+
+#newTaskInput::placeholder {
+    color: #858094;
+}
+
+#newTaskInput:focus,
+#taskDate:focus {
+    border-color: #8b5cf6;
+    box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.15);
+}
+
+/* Ícone e texto do calendário */
+#taskDate {
+    color-scheme: dark;
+    cursor: pointer;
+}
+
+/* Botão adicionar */
+#addTaskBtn {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 10px;
+    background: #7c3aed;
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+#addTaskBtn:hover {
+    background: #8b5cf6;
+    transform: translateY(-1px);
+}
+

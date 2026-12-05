@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXUS | Tarefas</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <div class="dashboard">
+
+        <aside class="sidebar">
+            <h2 class="logo">NEXUS<span>.</span></h2>
+
+            <nav>
+                <a href="../index.html">Dashboard</a>
+                <a class="active" href="tasks.html">Tarefas</a>
+                <a href="goals.html">Objetivos</a>
+                <a href="habits.html">Hábitos</a>
+                <a href="settings.html">Definições</a>
+            </nav>
+
+            <p class="sidebar-footer">PERSONAL HUB v1.0</p>
+        </aside>
+
+        <main class="main-content">
+
+            <header class="topbar">
+                <div>
+                    <p class="eyebrow">PERSONAL WORKSPACE</p>
+                    <h1>As minhas tarefas.</h1>
+                    <p class="subtitle">Organiza o teu dia, uma tarefa de cada vez.</p>
+                </div>
+
+                <div class="profile">N</div>
+            </header>
+
+            
+<section class="content-grid">
+
+    <!-- Adicionar tarefas -->
+    <article class="card">
+        <h2>Nova tarefa</h2>
+
+        <input
+            type="text"
+            id="newTaskInput"
+            placeholder="O que precisas de fazer?"
+        >
+
+        <input
+            type="date"
+            id="taskDate"
+        >
+
+        <button id="addTaskBtn" type="button">
+            + Adicionar tarefa
+        </button>
+    </article>
+
+    <!-- Tarefas de hoje -->
+    <article class="card tasks">
+        <h2>Para hoje</h2>
+        <p class="subtitle">O que tens de fazer hoje.</p>
+
+        <div id="todayTasks">
+            <div class="task">
+                <span>Estudar JavaScript</span>
+
+                <div class="task-actions">
+                    <button type="button" data-action="complete">✓</button>
+                    <button type="button" data-action="delete">🗑</button>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- Outras tarefas -->
+    <article class="card tasks">
+        <h2>Pendentes</h2>
+        <p class="subtitle">Tarefas para outros dias ou sem data definida.</p>
+
+        <div id="laterTasks">
+            <div class="task">
+                <span>Organizar o NEXUS</span>
+
+                <div class="task-actions">
+                    <button type="button" data-action="complete">✓</button>
+                    <button type="button" data-action="delete">🗑</button>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- Tarefas concluídas -->
+    <article class="card tasks">
+        <h2>Concluídas</h2>
+        <p class="subtitle">O que já conseguiste terminar.</p>
+
+        <div id="completedTasks"></div>
+    </article>
+
+</section>
+
+
+        </main>
+    </div>
+
+    <script src="../scripts/tasks.js" defer></script>
+</body>
+</html>
