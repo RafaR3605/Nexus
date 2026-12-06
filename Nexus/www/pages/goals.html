@@ -39,13 +39,46 @@
 
             <section class="content-grid">
 
-                <article class="card">
-                    <h2>Objetivos ativos</h2>
-                    <p class="subtitle">Acompanha o teu progresso.</p>
+    <!-- Criar objetivo -->
+    <article class="card">
+        <h2>Novo objetivo</h2>
+        <p class="subtitle">Define aquilo que queres alcançar.</p>
 
-                </article>
+        <form id="goalForm">
+            <input
+                type="text"
+                id="goalTitle"
+                placeholder="Nome do objetivo"
+                required
+            >
 
-            </section>
+            <textarea
+                id="goalDescription"
+                placeholder="Descrição (opcional)"
+                rows="3"
+            ></textarea>
+
+            <label for="goalDate">Data limite</label>
+            <input
+                type="date"
+                id="goalDate"
+            >
+
+            <button type="submit">
+                + Adicionar objetivo
+            </button>
+        </form>
+    </article>
+
+    <!-- Objetivos ativos -->
+    <article class="card tasks">
+        <h2>Os meus objetivos</h2>
+        <p class="subtitle">Acompanha o teu progresso.</p>
+
+        <div id="goalsList"></div>
+    </article>
+
+</section>
 
         </main>
     </div>
