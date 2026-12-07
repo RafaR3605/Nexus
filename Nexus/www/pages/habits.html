@@ -37,15 +37,36 @@
                 <div class="profile">N</div>
             </header>
 
-            <section class="content-grid">
+           <section class="content-grid">
 
-                <article class="card">
-                    <h2>Hábitos diários</h2>
-                    <p class="subtitle">Constrói consistência todos os dias.</p>
+    <!-- Criar hábito -->
+    <article class="card">
+        <h2>Novo hábito</h2>
+        <p class="subtitle">Que hábito queres desenvolver?</p>
 
-                </article>
+        <form id="habitForm">
+            <input
+                type="text"
+                id="habitName"
+                placeholder="Ex.: Estudar JavaScript"
+                required
+            >
 
-            </section>
+            <button type="submit">
+                + Adicionar hábito
+            </button>
+        </form>
+    </article>
+
+    <!-- Lista de hábitos -->
+    <article class="card tasks">
+        <h2>Os meus hábitos</h2>
+        <p class="subtitle">Acompanha a tua consistência.</p>
+
+        <div id="habitsList"></div>
+    </article>
+
+</section>
 
         </main>
     </div>

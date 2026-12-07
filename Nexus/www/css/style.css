@@ -435,3 +435,131 @@ button:hover {
 #goalForm button:active {
     transform: translateY(0);
 }
+
+
+/* =====================================
+   NEXUS - FORMULÁRIO DE HÁBITOS
+===================================== */
+
+#habitForm {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 20px;
+}
+
+#habitName {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px 16px;
+    background: #171522;
+    color: white;
+    border: 1px solid #302b42;
+    border-radius: 12px;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: all 0.25s ease;
+}
+
+#habitName::placeholder {
+    color: #858094;
+}
+
+#habitName:focus {
+    border-color: #8b5cf6;
+    box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.13);
+}
+
+#habitForm button {
+    padding: 14px;
+    background: #7c3aed;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+#habitForm button:hover {
+    background: #8b5cf6;
+    transform: translateY(-2px);
+}
+
+
+/* =====================================
+   CARTÕES DE HÁBITOS
+===================================== */
+
+.habit-item {
+    padding: 20px 0;
+    border-bottom: 1px solid #302b42;
+}
+
+.habit-item h3 {
+    margin-bottom: 8px;
+}
+
+.habit-history {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    margin: 18px 0;
+}
+
+.habit-day {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+    padding: 10px 4px;
+    background: #171522;
+    border: 1px solid #302b42;
+    border-radius: 10px;
+    color: #858094;
+    font-size: 12px;
+}
+
+.habit-day.completed {
+    background: rgba(139, 92, 246, 0.15);
+    border-color: #8b5cf6;
+    color: #c4a8ff;
+}
+
+.habit-item button {
+    padding: 10px 14px;
+    margin-right: 8px;
+    margin-top: 8px;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    font-family: inherit;
+    transition: 0.2s;
+}
+
+.habit-item button:first-of-type {
+    background: #7c3aed;
+    color: white;
+}
+
+.habit-item button:first-of-type:hover {
+    background: #8b5cf6;
+}
+
+.habit-item button.habit-done {
+    background: #263d32;
+    color: #8be0a8;
+}
+
+.habit-item button:last-of-type {
+    background: #302333;
+    color: #e5a0a0;
+}
+
+.habit-item button:last-of-type:hover {
+    background: #49303a;
+}

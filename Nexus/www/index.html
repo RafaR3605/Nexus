@@ -38,49 +38,36 @@
                 <div class="profile">N</div>
             </header>
 
-            <section class="stats">
+           <section class="stats">
 
-                <article class="card">
-                    <p>Tarefas concluídas</p>
-                    <h2>12</h2>
-                    <span>Esta semana</span>
-                </article>
+    <article class="card">
+        <p>Tarefas concluídas</p>
+        <h2 id="completedTasksCount">0</h2>
+        <span>Esta semana</span>
+    </article>
 
-                <article class="card">
-                    <p>Objetivos ativos</p>
-                    <h2>04</h2>
-                    <span>Em progresso</span>
-                </article>
+    <article class="card">
+        <p>Objetivos ativos</p>
+        <h2 id="activeGoalsCount">0</h2>
+        <span>Em progresso</span>
+    </article>
 
-                <article class="card">
-                    <p>Horas de foco</p>
-                    <h2>08h</h2>
-                    <span>Esta semana</span>
-                </article>
+    <article class="card">
+        <p>Hábitos concluídos</p>
+        <h2 id="completedHabitsCount">0</h2>
+        <span>Hoje</span>
+    </article>
 
-            </section>
+</section>
 
             <section class="content-grid">
 
                 <article class="card tasks">
-                    <h2>As minhas tarefas</h2>
-                    <p class="subtitle">O que tens para fazer hoje?</p>
+    <h2>As minhas tarefas</h2>
+    <p class="subtitle">O que tens para fazer hoje?</p>
 
-                    <div class="task">
-                        <span class="task-dot"></span>
-                        Aprender programação
-                    </div>
-
-                    <div class="task">
-                        <span class="task-dot"></span>
-                        Trabalhar no NEXUS
-                    </div>
-
-                    <div class="task">
-                        <span class="task-dot"></span>
-                        Definir objetivos
-                    </div>
-                </article>
+    <div id="dashboardTasks"></div>
+</article>
 
                 <article class="card focus">
                     <h2>Zona de foco</h2>
@@ -96,5 +83,6 @@
     </div>
 
     <script src="scripts/scripts.js"></script>
+    <script src="scripts/dashboard.js" defer></script>
 </body>
 </html>
