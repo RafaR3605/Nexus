@@ -563,3 +563,80 @@ button:hover {
 .habit-item button:last-of-type:hover {
     background: #49303a;
 }
+
+#profileForm {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 20px;
+}
+
+#profileName,
+#profileEmail,
+#profileBio {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px 16px;
+    background: #171522;
+    color: white;
+    border: 1px solid #302b42;
+    border-radius: 12px;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+#profileBio {
+    resize: vertical;
+}
+
+#profileForm label {
+    color: #b8b2c9;
+    font-size: 13px;
+}
+
+#profileForm input:focus,
+#profileForm textarea:focus {
+    border-color: #8b5cf6;
+    box-shadow: 0 0 0 3px rgba(139,92,246,.13);
+}
+
+#profileForm button {
+    padding: 14px;
+    background: #7c3aed;
+    color: white;
+    border: 0;
+    border-radius: 12px;
+    font-family: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.profile-preview {
+    text-align: center;
+    padding: 25px 10px;
+}
+
+.profile-avatar {
+    width: 85px;
+    height: 85px;
+    margin: 0 auto 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #7c3aed;
+    color: white;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.profile a {
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+}

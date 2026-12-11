@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXUS | Perfil</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <aside class="sidebar">
+            <h2 class="logo">NEXUS<span>.</span></h2>
+
+            <nav>
+                <a href="../index.html">Dashboard</a>
+                <a href="tasks.html">Tarefas</a>
+                <a href="goals.html">Objetivos</a>
+                <a href="habits.html">Hábitos</a>
+                <a href="settings.html">Definições</a>
+            </nav>
+
+            <p class="sidebar-footer">PERSONAL HUB v1.0</p>
+        </aside>
+
+        <main class="main-content">
+
+            <header class="topbar">
+                <div>
+                    <p class="eyebrow">PERSONAL WORKSPACE</p>
+                    <h1>O teu perfil.</h1>
+                    <p class="subtitle">Gere a tua informação pessoal.</p>
+                </div>
+
+                <div class="profile">N</div>
+            </header>
+
+            <section class="content-grid">
+
+                <article class="card">
+                    <h2>Informação pessoal</h2>
+                    <p class="subtitle">Personaliza a tua identidade no NEXUS.</p>
+
+                    <form id="profileForm">
+
+                        <label for="profileName">Nome</label>
+                        <input
+                            type="text"
+                            id="profileName"
+                            placeholder="O teu nome"
+                            required
+                        >
+
+                        <label for="profileEmail">Email</label>
+                        <input
+                            type="email"
+                            id="profileEmail"
+                            placeholder="O teu email"
+                        >
+
+                        <label for="profileBio">Sobre mim</label>
+                        <textarea
+                            id="profileBio"
+                            placeholder="Escreve um pouco sobre ti..."
+                            rows="4"
+                        ></textarea>
+
+                        <button type="submit">Guardar alterações</button>
+
+                    </form>
+                </article>
+
+                <article class="card">
+                    <h2>O teu perfil</h2>
+                    <p class="subtitle">Uma pequena apresentação.</p>
+
+                    <div class="profile-preview">
+                        <div class="profile-avatar" id="profileAvatar">N</div>
+
+                        <h2 id="previewName">O teu nome</h2>
+                        <p id="previewEmail" class="subtitle">O teu email</p>
+                        <p id="previewBio" class="subtitle">
+                            Ainda não adicionaste uma descrição.
+                        </p>
+                    </div>
+                </article>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="../scripts/profile.js" defer></script>
+
+</body>
+</html>
