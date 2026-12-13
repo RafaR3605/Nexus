@@ -1,5 +1,7 @@
 import "./perfillogo.js";
+import { testConnection } from "./supabase.js";
 
+testConnection();
 const completedtasks = JSON.parse(localStorage.getItem("nexusTasks")) || [];
 const habits = JSON.parse(localStorage.getItem("nexusHabits")) || [];
 const goals = JSON.parse(localStorage.getItem("nexusGoals")) || [];
