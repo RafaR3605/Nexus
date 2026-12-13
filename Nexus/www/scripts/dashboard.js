@@ -1,3 +1,5 @@
+import "./perfillogo.js";
+
 const completedtasks = JSON.parse(localStorage.getItem("nexusTasks")) || [];
 const habits = JSON.parse(localStorage.getItem("nexusHabits")) || [];
 const goals = JSON.parse(localStorage.getItem("nexusGoals")) || [];
@@ -26,3 +28,4 @@ const completedHabitsCount = habits.filter(habit =>
 completedtaskscountdisplay.textContent = completedTasksCount;
 goalscountdisplay.textContent = activeGoalsCount;
 hobiescount.textContent = completedHabitsCount;
+

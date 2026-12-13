@@ -1,4 +1,4 @@
-
+import "./perfillogo.js";
 let secondsRemaining = 1500;
 let timerInterval = null;
 
@@ -71,3 +71,4 @@ function resetTimer() {
     timerDisplay.textContent = `${String(Math.floor(secondsRemaining / 60)).padStart(2, "0")}:${String(secondsRemaining % 60).padStart(2, "0")}`;
    
 }
+

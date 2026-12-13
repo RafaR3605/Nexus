@@ -1,3 +1,6 @@
+import "./perfillogo.js";
+
+console.log("O habits.js está a funcionar!");
 
 // ==========================================
 // 1. ELEMENTOS HTML
