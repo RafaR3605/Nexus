@@ -1,6 +1,7 @@
 import "./perfillogo.js";
 let secondsRemaining = 1500;
 let timerInterval = null;
+localStorage.getItem("nexusGoals")
 
 const timerDisplay = document.querySelector(".timer");
 
